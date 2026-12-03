@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "bluefile_b3": "b3:a6b66ca85f6a5cd0092434336dbe079ea700af586161b33c6bca3fff7d5fe56d",
+  "bluefile_b3": "b3:9c3beb82836e851a3ac39454a9cfe5c5367ad29a49dd4b3dabddf157fb5d1357",
   "manifest": {
     "schema": 1,
     "name": "bidama-umu",
@@ -19,7 +19,8 @@
         "inputs": [
           "bidamas",
           "heni"
-        ]
+        ],
+        "stage": "ci"
       }
     },
     "apps": {},
